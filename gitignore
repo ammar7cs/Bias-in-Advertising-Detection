@@ -1,0 +1,31 @@
+Python cache files
+
+pycache/ *.py[cod]
+
+Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+Virtual environments
+
+venv/ env/ .venv/
+
+IDE settings
+
+.vscode/ .idea/
+
+System files
+
+.DS_Store Thumbs.db
+
+Logs
+
+*.log
+
+Data files (remove *.csv if you want to upload dataset)
+
+data/ .csv .xlsx
+
+Zip files
+
+*.zip
